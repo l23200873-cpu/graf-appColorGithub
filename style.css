@@ -1,0 +1,25 @@
+body {
+    /* Fondo con gradiente moderno */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: none;
+}
+
+#colorDisplay {
+    height: 150px;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para los inputs numéricos */
+input[type=number] {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.form-range::-webkit-slider-thumb {
+    background: #4b6cb7;
+}
